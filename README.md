@@ -14,3 +14,5 @@ npx playwright show-report
 
 ## Auteure
 Samia Lafi, Consultante QA, certifiée ISTQB
+
+<img width="1296" height="600" alt="image" src="https://github.com/user-attachments/assets/2d1697f4-9e9f-4138-9a1b-3e5fb4953b60" />
