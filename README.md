@@ -5,7 +5,9 @@ Automatisation de tests end-to-end sur ParaBank avec Playwright et TypeScript.
 ## Scénarios automatisés
 - Inscription d'un nouvel utilisateur
 - Connexion
+- Connexion refusée avec mauvais identifiants
 - Virement entre comptes
+- Intégration continue avec GitHub Actions, tests lancés à chaque push 
 
 ## Lancer les tests
 npm install
