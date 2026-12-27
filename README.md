@@ -7,6 +7,7 @@ Automatisation de tests end-to-end sur ParaBank avec Playwright et TypeScript et
 - Connexion
 - Connexion refusée avec mauvais identifiants
 - Virement entre comptes
+- Tests API : comptes, transactions et clients, avec Playwright, lancés automatiquement par GitHub Actions.
 - Intégration continue avec GitHub Actions, tests lancés à chaque push 
 
 ## Lancer les tests
