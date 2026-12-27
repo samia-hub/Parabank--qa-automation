@@ -1,6 +1,6 @@
 # ParaBank QA Automation
 
-Automatisation de tests end-to-end sur ParaBank avec Playwright et TypeScript.
+Automatisation de tests end-to-end sur ParaBank avec Playwright et TypeScript et GitHub Actions
 
 ## Scénarios automatisés
 - Inscription d'un nouvel utilisateur
